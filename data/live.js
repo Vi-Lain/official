@@ -1,13 +1,4 @@
 window.LIVE_DATA = {
-  "updatedAt": "2026-12-18T22:30:02.758195+00:00",
-  "streams": [
-    {
-      "member": "CHROM",
-      "platform": "YouTube",
-      "title": "【#ACPマイクラβ】神視点‼",
-      "url": "https://www.youtube.com/watch?v=ZHeZlkhXo5w",
-      "thumbnail": "https://i.ytimg.com/vi/ZHeZlkhXo5w/hqdefault.jpg",
-      "startedAt": "2026-12-18T14:46:19Z"
-    }
-  ]
+  "updatedAt": "2026-12-19T01:29:40.096830+00:00",
+  "streams": []
 };
